@@ -39,7 +39,7 @@ Self-serve or sales-led, demo gating, typical discount behaviour, implementation
 Launches, pricing changes, leadership hires, funding, layoffs from the last 12 months. Direction of travel matters more than today's feature list.
 
 ### 6. Decide where to compete
-Use the matrix in [references/teardown-template.md](references/teardown-template.md): segments where you win, where you tie and where you lose. Losing segments are as valuable as winning ones; they tell reps when to qualify out early.
+Map it as a matrix: segments where you win, where you tie and where you lose. Losing segments are as valuable as winning ones; they tell reps when to qualify out early.
 
 ## Output format
 

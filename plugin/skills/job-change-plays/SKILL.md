@@ -45,8 +45,6 @@ The account is now at risk; a quarter of churn traces back to a lost champion.
 3. Offer the replacement a fresh onboarding or review, framed as help, not as protecting a renewal.
 4. Run Play 1 on the departed champion as well.
 
-Read [references/job-change-messages.md](references/job-change-messages.md) for message templates for each play and stage.
-
 ## What good looks like
 
 - Plays run on timing, not on the alert. The day-one congratulation is the weakest message in sales.

@@ -43,8 +43,6 @@ Use this when a buyer pushes back. Most objections are questions in disguise; th
 ### 3. Write the response
 Acknowledge in a few words (no "I totally understand"), then the pattern. Keep email responses under 80 words. On calls, ask and then stop talking.
 
-Read [references/objection-library.md](references/objection-library.md) for responses to the 12 most common B2B objections, by stage.
-
 ### 4. Log it
 Every objection goes into the library with the response that worked. Patterns across deals feed messaging and product.
 

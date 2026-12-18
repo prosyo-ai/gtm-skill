@@ -36,7 +36,7 @@ The default for cold B2B is 4 emails over about 14-18 days:
 Add LinkedIn or phone steps between emails when the channel fits the persona; the multichannel cadence covers that.
 
 ### 2. Give each step one job
-No step repeats the previous one. Every follow-up must stand alone: many people only ever see one of the emails. Read [references/sequence-example.md](references/sequence-example.md) for a full annotated 4-step example and step-by-step variations.
+No step repeats the previous one. Every follow-up must stand alone: many people only ever see one of the emails.
 
 ### 3. Thread deliberately
 Step 2 replies in the same thread (it reads as a natural follow-up). Step 3 starts a new thread with a new subject, which gives a second chance at the inbox. Step 4 can go either way.

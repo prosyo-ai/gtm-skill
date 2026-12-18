@@ -47,8 +47,6 @@ Start in monitoring mode and tighten over weeks:
 | Quarantine | `p=quarantine; pct=25` then 50, 100 | No legitimate mail failing |
 | Reject | `p=reject` | Optional, for maximum protection |
 
-Read [references/dns-records.md](references/dns-records.md) for record examples, alignment explained and how to read aggregate reports.
-
 ### 5. Verify
 Send test emails to a mailbox you control and check the headers: `spf=pass`, `dkim=pass`, `dmarc=pass`, with the From domain aligned.
 

@@ -34,7 +34,7 @@ Use this when a small number of accounts are worth a coordinated effort. ABM wor
 Per account: economic buyer, champion candidates, evaluators, users, blockers. Five to ten names for 1:1 accounts.
 
 ### 3. Write the account insight
-What is happening at the account that makes your value urgent: strategy, triggers, pains, initiatives. Then the value hypothesis: "Because <insight>, <account> could <outcome> by <how>, worth about <impact>." Read [references/abm-plan-template.md](references/abm-plan-template.md) for the full one-page plan.
+What is happening at the account that makes your value urgent: strategy, triggers, pains, initiatives. Then the value hypothesis: "Because <insight>, <account> could <outcome> by <how>, worth about <impact>."
 
 ### 4. Plan plays by stage
 | Stage | Goal | Plays |

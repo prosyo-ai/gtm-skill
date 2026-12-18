@@ -52,8 +52,6 @@ Angle: <one sentence>
 Do not say: <phrases that make them tune out>
 ```
 
-Read [references/persona-examples.md](references/persona-examples.md) for two complete cards and the most common do-not-say phrases by role.
-
 ## What good looks like
 
 - A rep reading the card can write a different first line for a VP Sales and a RevOps manager at the same company.

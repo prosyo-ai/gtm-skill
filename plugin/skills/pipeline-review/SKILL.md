@@ -24,7 +24,7 @@ Use this weekly or before a forecast call. It turns a pipeline export into an ho
 ## The play
 
 ### 1. Check coverage
-Open pipeline due this period ÷ remaining target. Healthy coverage depends on win rate; at a 25% win rate, 3-4x is typical. Read [references/pipeline-health.md](references/pipeline-health.md) for the health checks, thresholds and the risk scoring table.
+Open pipeline due this period ÷ remaining target. Healthy coverage depends on win rate; at a 25% win rate, 3-4x is typical.
 
 ### 2. Run the health checks
 - **Aging**: deals in a stage longer than 1.5x the average for that stage.

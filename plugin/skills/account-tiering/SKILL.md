@@ -26,8 +26,6 @@ Use this when there are more accounts than time. It produces tiers that tell eve
 ### 1. Score fit and timing separately
 Fit says whether the account could ever buy; timing says whether it might buy now. Keep them as two numbers on a 0-100 scale. Combining them too early hides great-fit accounts that are simply not ready, and they belong in nurture, not the bin.
 
-Read [references/tiering-rubric.md](references/tiering-rubric.md) for the full rubric, the weights and the tie-break rules.
-
 ### 2. Place each account on the grid
 
 | | Timing high (60+) | Timing low |

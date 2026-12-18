@@ -43,7 +43,7 @@ If there is a problem: "Contoso was at 9 days and now closes in 4. Worth 20 minu
 If there is no problem: thank them, ask who else might feel it, and leave.
 
 ### 5. Brush-offs
-Read [references/call-objections.md](references/call-objections.md) for responses to the ten most common brush-offs. The principle: acknowledge, ask one question, then respect the answer.
+The principle: acknowledge, ask one question, then respect the answer.
 
 ## One-page call card
 

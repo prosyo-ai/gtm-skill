@@ -35,7 +35,7 @@ Use this whenever a deal enters a forecast or moves stage. It produces a scoreca
 | **Champion** | Who sells for us internally, with power? | Tested: they took an action that cost them effort |
 | **Competition** | What else are they considering, including doing nothing? | Named alternatives and why we win |
 
-0 unknown, 1 assumed, 2 partial evidence, 3 confirmed. Read [references/meddicc-scorecard.md](references/meddicc-scorecard.md) for scoring evidence examples and stage minimums.
+0 unknown, 1 assumed, 2 partial evidence, 3 confirmed.
 
 ### 2. Mark evidence
 For each score, note the evidence and the source (call date, email). Anything without evidence is scored 1 at most.

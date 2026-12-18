@@ -49,7 +49,7 @@ Plain words, short sentences, no hype, no exclamation marks in outreach, no emoj
 
 ## Pre-flight checklist
 
-Run this before any send or bulk change. Read [references/preflight-checklist.md](references/preflight-checklist.md) for the full version with examples of failures it catches.
+Run this before any send or bulk change.
 
 - Audience matches the ICP and excludes customers, open deals and opt-outs.
 - Every personalised line has a source.

@@ -25,7 +25,7 @@ Use this when results drop and the copy has not changed. Most "the campaign stop
 ## The play
 
 ### 1. Check authentication
-SPF, DKIM and DMARC must exist, align with the From domain, and pass. Large mailbox providers require all three for bulk senders and reject or junk unauthenticated mail. Read [references/audit-checklist.md](references/audit-checklist.md) for the full checklist and what each failure looks like.
+SPF, DKIM and DMARC must exist, align with the From domain, and pass. Large mailbox providers require all three for bulk senders and reject or junk unauthenticated mail.
 
 ### 2. Check the domain strategy
 - Cold email from the primary company domain risks the domain that carries invoices and customer mail. Use separate, aged sending domains that redirect to the main site.

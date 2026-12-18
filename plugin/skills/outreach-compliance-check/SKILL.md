@@ -34,8 +34,6 @@ Rules differ. Typical buckets:
 | Canada | Stricter consent rules; business-to-business exceptions are narrow |
 | Australia and others | Check local rules; consent expectations vary |
 
-Read [references/compliance-checklist.md](references/compliance-checklist.md) for the full checklist per region.
-
 ### 2. Check the data source
 The source must allow the use, be recent, and be explainable to the recipient if they ask. Personal email addresses and consumer data raise the bar sharply.
 

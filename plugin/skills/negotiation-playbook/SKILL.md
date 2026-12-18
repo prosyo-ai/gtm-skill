@@ -37,8 +37,6 @@ Use this when the buyer starts negotiating. The goal is a deal both sides are gl
 | Payment terms | Cash flow | Case study or reference |
 | Price lock | Budget certainty | Expanded scope |
 
-Read [references/give-get-scripts.md](references/give-get-scripts.md) for the trade scripts and responses to common pressure tactics.
-
 ### 3. Trade, never give
 Every concession is conditional: "If we can do X, can you do Y?" A discount without something in return teaches the buyer to ask again.
 

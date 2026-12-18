@@ -35,7 +35,7 @@ Top-down numbers ("the sales software market is $X billion") cannot be worked an
 Accounts × annual contract value. Use real deal data per segment; a blended average hides that enterprise accounts are 10x the value and 3x the cycle length.
 
 ### 4. Pressure-test SOM with capacity
-SOM must be reachable by the go-to-market you have or plan to fund. Capacity check: reps × accounts each can work per year × win rate. If capacity reaches 400 wins and SOM says 4,000, SOM is wrong. Read [references/sizing-worked-example.md](references/sizing-worked-example.md) for the full table.
+SOM must be reachable by the go-to-market you have or plan to fund. Capacity check: reps × accounts each can work per year × win rate. If capacity reaches 400 wins and SOM says 4,000, SOM is wrong.
 
 ### 5. Check outbound coverage
 Divide SAM accounts by the number of reps and by contacts touched per rep per quarter. If a team will exhaust its SAM in under 4 quarters, flag it: list fatigue is coming and the ICP needs widening or new channels.

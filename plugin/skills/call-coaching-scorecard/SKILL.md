@@ -36,8 +36,6 @@ Talk ratio (rep vs buyer), number of questions asked, longest rep monologue, whe
 | Objections | Clarifies before answering; calm; checks the answer landed |
 | Next step | Specific, dated, agreed on the call, with the right people |
 
-Read [references/scorecard-rubric.md](references/scorecard-rubric.md) for the full rubric per call type and example quotes for each score.
-
 ### 3. Quote the moments
 Two strengths and two misses, each with the exact quote and timestamp, and what a better line would have been.
 

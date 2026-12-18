@@ -38,7 +38,7 @@ Voice notes and short videos can replace message 2 or 3 for Tier 1 contacts; the
 Short lines, no subject, no sign-off block, no bullet lists, no links in message 1. Ask questions people can answer from their phone in five seconds.
 
 ### 3. Bridge from topic to problem
-Message 1 is about the topic that made you connect. The bridge to your problem comes through their answer, or in message 2 with a peer insight. Read [references/linkedin-sequence-example.md](references/linkedin-sequence-example.md) for a full example with reply branches.
+Message 1 is about the topic that made you connect. The bridge to your problem comes through their answer, or in message 2 with a peer insight.
 
 ### 4. Handle replies fast
 LinkedIn replies expect a response within hours. Positive replies get a meeting link or two time options; questions get a direct answer, not a pitch.

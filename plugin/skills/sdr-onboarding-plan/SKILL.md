@@ -24,7 +24,7 @@ Use this before a new SDR starts. A structured first month is the difference bet
 ## The play
 
 ### 1. Structure the first 90 days
-Read [references/onboarding-plan.md](references/onboarding-plan.md) for the week-by-week plan. The shape:
+The plan, week by week:
 
 | Phase | Weeks | Focus | Gate |
 | --- | --- | --- | --- |

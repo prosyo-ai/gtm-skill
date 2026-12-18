@@ -27,7 +27,7 @@ Use this when the way the team sells lives in a few people's heads. A good playb
 Interview top performers with the same questions: who they target first, how they open, what they ask in discovery, how they handle the top objections, how they get to the economic buyer. Their patterns become the plays.
 
 ### 2. Define stages by buyer actions
-Each stage has an exit criterion the buyer completes, not the rep. Example: "Discovery complete" means the buyer confirmed the problem, its impact and who decides. Read [references/playbook-outline.md](references/playbook-outline.md) for the full outline and stage table.
+Each stage has an exit criterion the buyer completes, not the rep. Example: "Discovery complete" means the buyer confirmed the problem, its impact and who decides.
 
 ### 3. Write one play per moment
 A play is: when it applies, the goal, the steps, the assets, and what good looks like. Keep each to one page. Typical plays: inbound follow-up, cold outbound, discovery, demo, multi-threading, proposal, negotiation, close, handoff to customer success.

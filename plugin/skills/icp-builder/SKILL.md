@@ -39,7 +39,7 @@ For each trait, compare the share among top customers with the share among lost 
 | Situational | Hiring for a role, new leader in seat, funding, expansion, a regulation deadline |
 | Behavioural | How they buy: committee size, procurement, self-serve trial or demo |
 
-Situational traits usually predict timing better than firmographics predict fit. Read [references/icp-scoring.md](references/icp-scoring.md) for the comparison table and the scoring weights.
+Situational traits usually predict timing better than firmographics predict fit.
 
 ### 3. Write the pain in the buyer's words
 Pull phrases from call notes, emails and reviews. "We lose two days a month reconciling payouts" beats "operational inefficiency".

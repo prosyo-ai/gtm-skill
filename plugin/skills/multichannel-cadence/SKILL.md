@@ -38,7 +38,7 @@ Use this when one channel is not enough. Prospects who see you in two or three p
 - **Tier 3**: 4-6 touches over 2-3 weeks, 1-2 channels, segment copy.
 
 ### 3. Order the touches
-Start where trust is cheapest: a LinkedIn profile view or connection request before the first email makes the email's sender name familiar. Calls work best right after an email ("I sent you a note on Tuesday about..."). Read [references/cadence-templates.md](references/cadence-templates.md) for day-by-day templates per tier.
+Start where trust is cheapest: a LinkedIn profile view or connection request before the first email makes the email's sender name familiar. Calls work best right after an email ("I sent you a note on Tuesday about...").
 
 ### 4. Thread the story
 Every touch references the same problem from a new angle: the email names the problem, the LinkedIn message asks a question about it, the call follows up on the email, the video shows a 30-second example.

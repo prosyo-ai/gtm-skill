@@ -36,8 +36,6 @@ Follow the timeline of the purchase:
 4. **Decision**: "What made you pick this? Who else had a say? What almost stopped it?"
 5. **After**: "What's different now? What would you miss if it disappeared?"
 
-Read [references/interview-guide.md](references/interview-guide.md) for the full guide with follow-ups and the synthesis template.
-
 ### 3. Avoid leading questions
 Not "Would you say our reporting saved you time?" but "What happened the last time you needed a report?" Ask for specific past events, not hypothetical future behaviour.
 

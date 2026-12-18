@@ -27,7 +27,7 @@ Use this once a buyer agrees the problem is worth solving. A shared plan turns "
 Start from the date the buyer needs results, not your quarter end. "To have reps using it by 1 March, onboarding starts 1 February, so signature by 25 January."
 
 ### 2. List every step, both sides
-Evaluation, stakeholder meetings, technical review, security questionnaire, legal review, procurement and vendor setup, budget approval, signature, kickoff, onboarding milestones. Most slipped deals slip on steps nobody listed. Read [references/map-template.md](references/map-template.md) for the template and typical durations.
+Evaluation, stakeholder meetings, technical review, security questionnaire, legal review, procurement and vendor setup, budget approval, signature, kickoff, onboarding milestones. Most slipped deals slip on steps nobody listed.
 
 ### 3. Assign owners and dates
 Every step has a named owner (buyer or seller side) and a date. Steps without a buyer-side owner are wishes.

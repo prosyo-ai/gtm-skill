@@ -33,7 +33,7 @@ For the top results, note what they cover, how deep they go, what they miss, and
 One sentence: "The <format> that <does what the others don't> for <audience>."
 
 ### 4. Build the outline
-Read [references/brief-template.md](references/brief-template.md) for the full template. It covers:
+The brief covers:
 - Title tag (under 60 characters) and meta description (under 155).
 - H1 and H2/H3 structure, each with what it must say.
 - Questions to answer (from search suggestions and buyer calls), each answered in the first sentence of its section.

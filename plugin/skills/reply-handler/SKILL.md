@@ -36,8 +36,6 @@ Use this when replies arrive from a campaign. Speed decides how many positive re
 | Out of office | Auto-reply | Pause; resume after return date |
 | Unsubscribe or hostile | "Remove me", "Stop" | Now: suppress everywhere |
 
-Read [references/reply-playbook.md](references/reply-playbook.md) for a draft pattern for each class.
-
 ### 2. Draft the response
 - Answer what they asked first, in their length. A one-line reply gets a short answer.
 - Interested: confirm, offer two specific times or the booking link, and one line on what the call will cover.

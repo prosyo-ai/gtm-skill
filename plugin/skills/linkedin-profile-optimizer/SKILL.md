@@ -30,7 +30,7 @@ Formula: **I help <who> <achieve outcome or fix problem>** | proof or specialism
 - Buyer-focused: "Helping restaurant groups close payroll in a day, not a week | Account Executive at Acme"
 
 ### 2. About section: the buyer's story
-Read [references/profile-templates.md](references/profile-templates.md) for the About structure and three examples. Short version:
+For the About section:
 1. A first line about the reader's problem (only the first lines show before "see more").
 2. What you have seen working with people like them.
 3. How you help, in plain words.

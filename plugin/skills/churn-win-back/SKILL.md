@@ -42,7 +42,7 @@ Score each account: past value, how far they got (active users, outcomes), wheth
 - Low adoption: 3 to 6 months later, with a new owner if possible.
 
 ### 4. Write short and honest
-Name the reason they left, say what changed, offer one easy step back. Never pretend the relationship ended well if it did not. Read [references/win-back-messages.md](references/win-back-messages.md) for messages by churn reason.
+Name the reason they left, say what changed, offer one easy step back. Never pretend the relationship ended well if it did not.
 
 ### 5. Make returning easy
 A clear path: data restored if retained, a short guided restart, a fair price. Ask what would need to be true for it to work this time.

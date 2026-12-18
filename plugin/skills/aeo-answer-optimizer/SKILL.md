@@ -30,7 +30,7 @@ Group buyer questions by type: "what is", "best tools for", "x vs y", "how to", 
 Ask several assistants the top questions. Record whether you are mentioned, what is said, which sources are cited and what is wrong or outdated. Repeat monthly; answers change.
 
 ### 3. Rewrite pages for extraction
-Read [references/aeo-checklist.md](references/aeo-checklist.md) for the page-level checklist. The core:
+For each page:
 - Lead each section with a direct, one or two sentence answer, then the detail.
 - State facts plainly and consistently across pages: what it is, who it is for, price, limits.
 - Use comparison tables with clear criteria; assistants reuse tables well.

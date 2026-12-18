@@ -24,7 +24,7 @@ Use this when the company cannot say what it does in a sentence that makes a buy
 ## The play
 
 ### 1. Start with the alternative, not the product
-What does the buyer do today without you? The value proposition is the difference between that and life with you. Read [references/value-prop-canvas.md](references/value-prop-canvas.md) for the canvas and a worked example.
+What does the buyer do today without you? The value proposition is the difference between that and life with you.
 
 ### 2. Find the outcome only you deliver
 List the outcomes customers mention. Strike every outcome a competitor could claim with a straight face. What is left is your positioning; if nothing is left, the differentiation is in the how (speed, simplicity, a segment you serve better), so say that.

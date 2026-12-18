@@ -32,8 +32,6 @@ The email is about one problem the reader probably has. Not three benefits, not 
 3. **Proof**: a peer who solved it, with a concrete result. One sentence.
 4. **Ask**: low-friction, interest-based. "Worth a look?" beats "Do you have 30 minutes Tuesday at 2pm?"
 
-Read [references/cold-email-frameworks.md](references/cold-email-frameworks.md) for alternative frames, annotated examples and the line-by-line edit checklist.
-
 ### 3. Write three angles
 Typical set: a trigger angle, a pain angle and a peer-proof angle. Each variant is a real alternative, not the same email with synonyms.
 

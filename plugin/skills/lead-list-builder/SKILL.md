@@ -29,7 +29,7 @@ Translate the ICP into filters, in two layers:
 - **Account filters**: industry, headcount band, region, technologies, growth or hiring signals, keywords in the company description.
 - **Contact filters**: title keywords, seniority, function, tenure, region.
 
-Write exclusions explicitly: competitors, partners, agencies that match on keywords, subsidiaries of current customers. Read [references/filter-recipes.md](references/filter-recipes.md) for title-keyword patterns and the exclusions people forget.
+Write exclusions explicitly: competitors, partners, agencies that match on keywords, subsidiaries of current customers.
 
 ### 2. Build accounts first, then people
 Pull accounts, review a random 30, fix the filters, then pull contacts. Skipping the account review is how lists fill with vendors, students and recruiters who match a keyword.

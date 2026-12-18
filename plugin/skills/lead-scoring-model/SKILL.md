@@ -31,7 +31,7 @@ Use this when the question is "which leads should sales call first?". It produce
 A single blended number lets a student who downloads ten ebooks outrank a VP who visited pricing once.
 
 ### 2. Derive points from data
-For each attribute and action, compare the opportunity rate of leads that have it with the base rate. Points roughly follow the lift: an action with 4x the base opportunity rate earns about twice the points of one with 2x. Read [references/scoring-tables.md](references/scoring-tables.md) for starter tables and the lift method.
+For each attribute and action, compare the opportunity rate of leads that have it with the base rate. Points roughly follow the lift: an action with 4x the base opportunity rate earns about twice the points of one with 2x.
 
 ### 3. Add negative scores and decay
 Subtract for students, competitors, personal emails, job seekers and unsubscribes. Halve engagement points every 30 days so old activity does not keep a lead hot.

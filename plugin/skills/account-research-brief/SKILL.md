@@ -36,7 +36,7 @@ Search the CRM before the web. A lost deal from last year, an existing customer 
 Stop when the brief is complete. Thirty minutes of research for a Tier 1 account, five for Tier 2.
 
 ### 3. Pick the triggers that matter
-A trigger is a change that creates urgency: a new leader, funding, expansion, a hiring wave, a launch, a regulation, a bad quarter. Keep only triggers from the last 6 months and only those that connect to your offer. Read [references/trigger-library.md](references/trigger-library.md) for the trigger list with suggested angles.
+A trigger is a change that creates urgency: a new leader, funding, expansion, a hiring wave, a launch, a regulation, a bad quarter. Keep only triggers from the last 6 months and only those that connect to your offer.
 
 ### 4. Connect triggers to pains
 Write each as "Because <trigger>, they probably <pain>, which we solve by <outcome>." If you cannot fill all three parts, it is trivia, not an angle.

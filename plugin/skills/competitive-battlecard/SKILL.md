@@ -41,8 +41,6 @@ Questions the rep asks that lead the buyer to discover the competitor's weakness
 ### 6. Traps
 What the competitor says about you and how to answer it; what not to do (trash talk, matching their discount without a trade).
 
-Read [references/battlecard-template.md](references/battlecard-template.md) for the full one-page template and a filled example.
-
 ## What good looks like
 
 - Fits on one screen; a rep can find an answer mid-call.

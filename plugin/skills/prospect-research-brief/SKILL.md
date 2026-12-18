@@ -33,7 +33,7 @@ Check they still work at the company and in the role. Roughly one in five B2B co
 4. Shared ground: same former employer, same community, same school, a mutual customer. Use only if real and relevant.
 
 ### 3. Rank the hooks
-Score each hook on two questions: is it specific to this person, and does it connect to the problem you solve? Keep only hooks that pass both. Read [references/hook-ranking.md](references/hook-ranking.md) for the ranking grid and examples of strong and weak hooks.
+Score each hook on two questions: is it specific to this person, and does it connect to the problem you solve? Keep only hooks that pass both.
 
 ### 4. Write the openers
 One for email, one for LinkedIn. One or two sentences each, built from the strongest hook, ending in a natural bridge to the problem, not to your product.

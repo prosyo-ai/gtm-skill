@@ -32,8 +32,6 @@ Count rows, columns, blanks per column, and obvious junk (test rows, header repe
 - **Titles**: keep the original, add a normalised seniority and function column.
 - **Domains**: lower case, strip www and paths, derive from email when missing.
 
-Read [references/cleaning-rules.md](references/cleaning-rules.md) for the full normalisation and risk rules with edge cases.
-
 ### 3. Deduplicate
 Match on email first, then on LinkedIn URL, then on first name + last name + domain. Keep the most complete record and merge the rest.
 

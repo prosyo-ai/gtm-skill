@@ -36,8 +36,6 @@ From research, write: "I think <company> struggles with <problem> because <evide
 4. **Priority**: why now, what happens if nothing changes, other priorities competing.
 5. **Decision**: who decides, how they buy, budget timing, what they need to see.
 
-Read [references/discovery-questions.md](references/discovery-questions.md) for the full bank with follow-ups and the qualification checklist.
-
 ### 4. Prepare for the likely objections
 Pick the two most likely given their situation and have one question and one proof ready for each.
 

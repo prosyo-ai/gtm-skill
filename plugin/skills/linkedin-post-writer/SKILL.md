@@ -33,8 +33,6 @@ Use this to turn an idea, a customer story or an opinion into a post the right b
 | Data post | Surprising number → what it means → what to do | Credibility with analytical buyers |
 | Behind the scenes | What we tried → what happened → what we learned | Trust, transparency |
 
-Read [references/post-formats.md](references/post-formats.md) for a template and an example of each.
-
 ### 2. Write the hook
 The first two lines decide whether anyone clicks "see more". Hooks that work: a specific number, a counter-intuitive claim, a vivid moment, or the reader's exact problem. Avoid questions as the very first line and avoid "I'm excited to announce".
 

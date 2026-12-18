@@ -27,7 +27,7 @@ Use this before a campaign goes out, or when results are poor. It produces a sco
 A busy person on a phone, between meetings, who has never heard of you. Note the moment you would stop reading.
 
 ### 2. Score six dimensions
-Score each 1-5 using [references/review-rubric.md](references/review-rubric.md):
+Score each 1-5:
 
 | Dimension | Question |
 | --- | --- |

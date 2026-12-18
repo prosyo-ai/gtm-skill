@@ -27,7 +27,7 @@ Use this weekly or at the end of a campaign. It answers three questions: what is
 Contacts → delivered → replied → positive → booked → held → opportunity. Calculate each conversion. Skip open rates as a decision metric; open tracking is unreliable and often turned off for deliverability.
 
 ### 2. Benchmark
-Read [references/outbound-benchmarks.md](references/outbound-benchmarks.md) for typical ranges by channel and what each gap usually means. Benchmarks are a sanity check, not a target; your own trend matters more.
+Benchmarks are a sanity check, not a target; your own trend matters more.
 
 ### 3. Find the break
 The first stage below benchmark is the problem to fix; improving later stages first is wasted effort.

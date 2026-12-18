@@ -27,7 +27,7 @@ Use this to turn a noisy stream of events into a short list of accounts to conta
 List every signal you can detect. For each, write the "so what": why this event makes your offer more relevant now. Signals without a clear "so what" are noise, however easy they are to collect.
 
 ### 2. Weight by strength and freshness
-Strength reflects how often the signal precedes a real opportunity. Freshness reflects how fast it decays. Read [references/signal-weights.md](references/signal-weights.md) for the starter weights, decay curves and the stacking rules.
+Strength reflects how often the signal precedes a real opportunity. Freshness reflects how fast it decays.
 
 ### 3. Stack signals per account
 One signal is a hint; two or three on the same account in the same month is a pattern. Score = sum of decayed signal weights × fit multiplier (Tier 1: 1.0, Tier 2: 0.7, Tier 3: 0.4). Accounts outside the ICP get no multiplier and do not make the list, however loud their signals.
