@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Builds plugin/ : the Claude Code plugin that Anthropic's directory and the
 // marketplace install. It holds only what an agent needs (the skills, the
-// manifest, an icon, a README and the license) so nothing else in the repo
-// (tools, CI, cover images) is part of the plugin. Zero dependencies.
+// manifest, a README and the license) so nothing else in the repo (tools, CI,
+// images) is part of the plugin. The directory refuses a new plugin that ships
+// images, so the icon stays out too. Zero dependencies.
 // Run from anywhere: node tools/build-plugin.mjs [--check]
 //   --check  exits 1 when plugin/ is out of date (CI)
 
@@ -19,7 +20,6 @@ const files = new Map();
 const text = (rel, body) => files.set(rel, Buffer.from(body.replace(/\r\n/g, '\n'), 'utf8'));
 
 text('.claude-plugin/plugin.json', `${JSON.stringify(manifest, null, 2)}\n`);
-files.set('.claude-plugin/icon.png', fs.readFileSync(path.join(ROOT, 'assets', 'brand', 'plugin-icon.png')));
 text('LICENSE', fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8'));
 
 const byCat = new Map(CATEGORIES.map((c) => [c.slug, []]));
