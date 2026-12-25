@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-77-8b5cf6.svg)](#the-library)
 
-**<!-- count -->77<!-- /count --> free, open-source go-to-market skills** for AI agents: prospecting, research, buying signals, cold email, LinkedIn, deliverability, reply handling, deals, positioning, RevOps, SEO and AI search. Built and maintained by [Prosyo](https://prosyo.com), open to contributions from every GTM operator.
+**<!-- count -->78<!-- /count --> free, open-source go-to-market skills** for AI agents: prospecting, research, buying signals, cold email, LinkedIn, deliverability, reply handling, deals, positioning, RevOps, SEO and AI search. Built and maintained by [Prosyo](https://prosyo.com), open to contributions from every GTM operator.
 
 Every skill is a plain `SKILL.md` that any agent can read: Claude Code, Claude.ai, Codex, Cursor, Gemini CLI, Windsurf and the rest. Each one encodes the judgment of a good operator (what to notice first, the common mistake, what good output looks like), not just a list of steps.
 
@@ -46,7 +46,7 @@ npx skills add prosyo-ai/gtm-skill --list
 ## The library
 
 <!-- catalog:start -->
-**77 skills** across 14 categories.
+**78 skills** across 14 categories.
 
 ### Research & ICP
 
@@ -70,6 +70,7 @@ npx skills add prosyo-ai/gtm-skill --list
 | [Lead scoring model](skills/lead-scoring-model/SKILL.md) | You need a lead scoring model that sales trusts: inbound leads pile up unworked, marketing and sales argue about MQL quality, or reps chase the wrong leads first. | `--skill lead-scoring-model` |
 | [List cleaning](skills/list-cleaning/SKILL.md) | A prospect or contact list needs cleaning before outreach or import: "clean this CSV", "dedupe my leads", "fix the names and titles", "why are my bounces high". | `--skill list-cleaning` |
 | [Lookalike account finder](skills/lookalike-account-finder/SKILL.md) | You want more accounts like your best customers: "find companies like our top 10", "build a lookalike list", "who else looks like Acme". | `--skill lookalike-account-finder` |
+| [Warm path mapper](skills/warm-path-mapper/SKILL.md) | You want a warm way into a named account or person instead of a cold message: "who can introduce me", "who do we know there", "find a warm path", "map my network to this account", "get a warm intro to the CIO". | `--skill warm-path-mapper` |
 
 ### Signals
 
