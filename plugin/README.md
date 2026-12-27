@@ -1,6 +1,6 @@
 # Prosyo GTM Skills
 
-77 open-source go-to-market skills for Claude: research, prospecting, buying signals, cold email, LinkedIn, deliverability, reply handling, deals, positioning, RevOps, SEO and AEO.
+78 open-source go-to-market skills for Claude: research, prospecting, buying signals, cold email, LinkedIn, deliverability, reply handling, deals, positioning, RevOps, SEO and AEO.
 
 Each skill teaches Claude how a strong operator runs one play, including what good output looks like and the common mistakes. Skills draft, research and analyse; anything that would send messages or change records in bulk waits for your approval.
 
@@ -27,7 +27,7 @@ You can also call a skill directly: `/prosyo-gtm-skills:cold-email-writer`.
 ## Skills
 
 - **Research & ICP:** Account research brief, Buyer persona builder, Competitor teardown, Customer interview guide, ICP builder, Prospect research brief, TAM, SAM and SOM calculator.
-- **Prospecting:** Account tiering, Buying committee mapper, Lead list builder, Lead scoring model, List cleaning, Lookalike account finder.
+- **Prospecting:** Account tiering, Buying committee mapper, Lead list builder, Lead scoring model, List cleaning, Lookalike account finder, Warm path mapper.
 - **Signals:** Buying signal scoring, Funding signal outreach, Hiring signal outreach, Job change plays, Post engagement outreach, Tech stack signal outreach, Website visitor follow-up.
 - **Cold Email:** Break-up email, Cold email sequence, Cold email writer, Email copy review, First line personalization, Follow-up email writer, Subject line writer.
 - **LinkedIn:** LinkedIn comment strategy, LinkedIn connection note, LinkedIn message sequence, LinkedIn post writer, LinkedIn profile optimizer, Social selling routine.

@@ -3,7 +3,7 @@
   "repo": "https://github.com/prosyo-ai/gtm-skill",
   "branch": "main",
   "license": "MIT",
-  "count": 77,
+  "count": 78,
   "categories": [
     {
       "slug": "research",
@@ -17,7 +17,7 @@
       "name": "Prospecting",
       "headline": "Claude skills for B2B prospecting and list building",
       "description": "Build lead lists that convert: list criteria, lookalike accounts, account tiers, lead scoring, buying committees and list hygiene before a single message goes out.",
-      "count": 6
+      "count": 7
     },
     {
       "slug": "signals",
@@ -105,6 +105,15 @@
     }
   ],
   "authors": [
+    {
+      "slug": "keith-fleishman",
+      "name": "Keith Fleishman",
+      "title": "Founder @ KAF World Digital",
+      "url": "https://kafworlddigital.com",
+      "linkedin": "",
+      "avatar": "",
+      "bio": "Keith Fleishman is a go-to-market leader in London and the founder of KAF World Digital, a studio that builds AI for sales teams. He built his career on the partner side of the Salesforce ecosystem and was a featured speaker at Salesforce Agentforce World Tour London. He is not a coder: he builds his own AI sales tools and uses them every day."
+    },
     {
       "slug": "prosyo",
       "name": "Prosyo",
@@ -8703,6 +8712,152 @@
       "references": [],
       "words": 450,
       "updated": "2026-10-23T01:49:50+05:30"
+    },
+    {
+      "name": "warm-path-mapper",
+      "title": "Warm path mapper",
+      "description": "Use this skill when you want a warm way into a named account or person instead of a cold message: \"who can introduce me\", \"who do we know there\", \"find a warm path\", \"map my network to this account\", \"get a warm intro to the CIO\". Checks there is a reason to talk now, finds the people who could bridge you to the buyer, scores how strong each relationship really is, picks one route per target, and drafts a small useful piece of work the bridge can pass on. Holds every message for approval and logs the next hop after each conversation.",
+      "summary": "Use this when you know who you want to reach and a cold message would be a waste of the name. It produces one recommended route per target, with the evidence for it and something worth passing on.",
+      "category": "prospecting",
+      "category_name": "Prospecting",
+      "tags": [
+        "Sales",
+        "Sales Leaders",
+        "Founders",
+        "SDR"
+      ],
+      "keywords": [
+        "warm introduction sales",
+        "who do we know at this account",
+        "relationship mapping",
+        "warm path to buyer",
+        "network mapping skill",
+        "partner introductions"
+      ],
+      "inputs": [
+        "Target accounts or people",
+        "Your network and your colleagues' networks",
+        "Current customers and partners",
+        "What you can offer"
+      ],
+      "outputs": [
+        "Path map",
+        "Route score",
+        "One recommended route per target",
+        "Bridge note",
+        "Next hop log"
+      ],
+      "works_with": [],
+      "version": "1.0.0",
+      "license": "MIT",
+      "author": {
+        "slug": "keith-fleishman",
+        "name": "Keith Fleishman",
+        "url": "https://kafworlddigital.com"
+      },
+      "contributors": [],
+      "path": "skills/warm-path-mapper",
+      "url": "https://github.com/prosyo-ai/gtm-skill/tree/main/skills/warm-path-mapper",
+      "raw_url": "https://raw.githubusercontent.com/prosyo-ai/gtm-skill/main/skills/warm-path-mapper/SKILL.md",
+      "install": "npx skills add prosyo-ai/gtm-skill --skill warm-path-mapper",
+      "cover_url": null,
+      "markdown": "---\nname: warm-path-mapper\ndescription: \"Use this skill when you want a warm way into a named account or person instead of a cold message: \\\"who can introduce me\\\", \\\"who do we know there\\\", \\\"find a warm path\\\", \\\"map my network to this account\\\", \\\"get a warm intro to the CIO\\\". Checks there is a reason to talk now, finds the people who could bridge you to the buyer, scores how strong each relationship really is, picks one route per target, and drafts a small useful piece of work the bridge can pass on. Holds every message for approval and logs the next hop after each conversation.\"\nlicense: MIT\nmetadata:\n  title: Warm path mapper\n  category: prospecting\n  tags: \"Sales, Sales Leaders, Founders, SDR\"\n  author: keith-fleishman\n  version: \"1.0.0\"\n  keywords: \"warm introduction sales, who do we know at this account, relationship mapping, warm path to buyer, network mapping skill, partner introductions\"\n  inputs: \"Target accounts or people, Your network and your colleagues' networks, Current customers and partners, What you can offer\"\n  outputs: \"Path map, Route score, One recommended route per target, Bridge note, Next hop log\"\n---\n\nUse this when you know who you want to reach and a cold message would be a waste of the name. It produces one recommended route per target, with the evidence for it and something worth passing on.\n\n## Inputs\n\n- The target: a named person, or an account plus the roles that matter there.\n- Relationship sources you are allowed to use: your own contacts, colleagues who agree to be asked, past deal records, customers, partners.\n- What you can offer that is specific to this buyer.\n- Who owns the account today. If a colleague does, they get asked first.\n\n## The play\n\n### 1. Find the reason before the route\nA warm introduction with no reason behind it spends a favour on small talk. Look for two things that line up:\n\n- **Their side**: a new leader, a launch, a job ad that names the problem, a funding round, a public complaint.\n- **Your side**: a result, a capability or a customer story that speaks to exactly that.\n\nIf only one side is there, park the target and say which side is missing.\n\n### 2. Name two to four people, not one\nThe person who decides, the person who holds the budget, the person who feels the problem, and someone who would use it.\n\n### 3. List every possible bridge\nFor each person, look in this order, because trust drops as you go down:\n\n1. People who have worked with both of you.\n2. Customers and partners who already deal with that team.\n3. Colleagues who delivered work nearby.\n4. Shared former employers with overlapping years and teams.\n5. Shared groups, events and online connections.\n\n### 4. Score the relationship, not the connection\nBeing connected online is not a relationship. Score each bridge from 0 to 5 on both halves, you to bridge and bridge to target. The route is worth the lower of the two. Use 4 and above, check 3 with the bridge first, and treat anything lower as a request for advice or no path at all. Read [references/path-scoring.md](references/path-scoring.md) for the full rubric. If you cannot tell how well two people know each other, ask the user.\n\n### 5. Pick one route per target\nOne bridge, one line on why them, one line on why now. Keep a second route in reserve. Two bridges asked at the same time will compare notes.\n\n### 6. Give the bridge something to carry\nDo not ask for \"an intro\". Make one small, useful thing for that buyer from public information: a one-page read on a risk they face, a teardown of one page of their product, a story from a similar company. Passing on something useful makes the bridge look good. Read [references/bridge-notes.md](references/bridge-notes.md) for formats and a worked example.\n\n### 7. Draft, then stop\nWrite the note to the bridge. Show the exact text and wait for a clear yes. The bridge checks with the target before any introduction is made.\n\n### 8. Ask for the next hop\nEnd every good conversation with \"Who else should see this?\" Log the name, who said it and when. Tell the bridge what happened, whatever the outcome.\n\n## Output format\n\n```\nTarget: <person, role, account>   Owner: <who owns the account>\nReason now: <their side> + <our side>   Source: <link>\nRoutes:\n  bridge | how they know each side | you-bridge | bridge-target | score | evidence\nRecommended: <bridge> because <one line>\nReserve: <bridge>\nTo carry: <the small useful thing>\nDraft note: <exact text, not sent>\nUnknowns to ask the user: <list>\n```\n\n## What good looks like\n\n- The best operators start with who the bridge trusts, not with who the target is.\n- Every score has evidence a colleague could check: a shared project, a deal, a date range.\n- The map says \"no warm path\" when there isn't one. That is a real finding, and it sends you to a well-researched direct message.\n- The bridge can act in a minute, from a phone, without explaining anything on your behalf.\n- The common mistake is treating a mutual online connection as a warm path. The bridge replies \"I don't really know them\", and a favour is gone.\n\n## Rules\n\n- MUST show the exact message and get approval before anything is sent.\n- MUST check with the account owner before using a route into their account.\n- MUST let the bridge decline without a reason, and never ask the same person twice for the same target.\n- NEVER claim or imply a relationship that has not been confirmed.\n- NEVER name the bridge to the target before the bridge has agreed.\n\n## Example prompts\n\n- \"Who can get me a warm intro to the new operations director at Fabrikam?\"\n- \"Map our team's relationships into these ten accounts and give me one route for each.\"\n- \"I have a mutual connection with this buyer. Is it strong enough to use, and what should I send?\"\n",
+      "html": "<p>Use this when you know who you want to reach and a cold message would be a waste of the name. It produces one recommended route per target, with the evidence for it and something worth passing on.</p>\n<h2 id=\"inputs\">Inputs</h2>\n<ul><li>The target: a named person, or an account plus the roles that matter there.</li><li>Relationship sources you are allowed to use: your own contacts, colleagues who agree to be asked, past deal records, customers, partners.</li><li>What you can offer that is specific to this buyer.</li><li>Who owns the account today. If a colleague does, they get asked first.</li></ul>\n<h2 id=\"the-play\">The play</h2>\n<h3 id=\"1-find-the-reason-before-the-route\">1. Find the reason before the route</h3>\n<p>A warm introduction with no reason behind it spends a favour on small talk. Look for two things that line up:</p>\n<ul><li><strong>Their side</strong>: a new leader, a launch, a job ad that names the problem, a funding round, a public complaint.</li><li><strong>Your side</strong>: a result, a capability or a customer story that speaks to exactly that.</li></ul>\n<p>If only one side is there, park the target and say which side is missing.</p>\n<h3 id=\"2-name-two-to-four-people-not-one\">2. Name two to four people, not one</h3>\n<p>The person who decides, the person who holds the budget, the person who feels the problem, and someone who would use it.</p>\n<h3 id=\"3-list-every-possible-bridge\">3. List every possible bridge</h3>\n<p>For each person, look in this order, because trust drops as you go down:</p>\n<ol><li>People who have worked with both of you.</li><li>Customers and partners who already deal with that team.</li><li>Colleagues who delivered work nearby.</li><li>Shared former employers with overlapping years and teams.</li><li>Shared groups, events and online connections.</li></ol>\n<h3 id=\"4-score-the-relationship-not-the-connection\">4. Score the relationship, not the connection</h3>\n<p>Being connected online is not a relationship. Score each bridge from 0 to 5 on both halves, you to bridge and bridge to target. The route is worth the lower of the two. Use 4 and above, check 3 with the bridge first, and treat anything lower as a request for advice or no path at all. Read <a href=\"https://github.com/prosyo-ai/gtm-skill/blob/main/skills/warm-path-mapper/references/path-scoring.md\">references/path-scoring.md</a> for the full rubric. If you cannot tell how well two people know each other, ask the user.</p>\n<h3 id=\"5-pick-one-route-per-target\">5. Pick one route per target</h3>\n<p>One bridge, one line on why them, one line on why now. Keep a second route in reserve. Two bridges asked at the same time will compare notes.</p>\n<h3 id=\"6-give-the-bridge-something-to-carry\">6. Give the bridge something to carry</h3>\n<p>Do not ask for &quot;an intro&quot;. Make one small, useful thing for that buyer from public information: a one-page read on a risk they face, a teardown of one page of their product, a story from a similar company. Passing on something useful makes the bridge look good. Read <a href=\"https://github.com/prosyo-ai/gtm-skill/blob/main/skills/warm-path-mapper/references/bridge-notes.md\">references/bridge-notes.md</a> for formats and a worked example.</p>\n<h3 id=\"7-draft-then-stop\">7. Draft, then stop</h3>\n<p>Write the note to the bridge. Show the exact text and wait for a clear yes. The bridge checks with the target before any introduction is made.</p>\n<h3 id=\"8-ask-for-the-next-hop\">8. Ask for the next hop</h3>\n<p>End every good conversation with &quot;Who else should see this?&quot; Log the name, who said it and when. Tell the bridge what happened, whatever the outcome.</p>\n<h2 id=\"output-format\">Output format</h2>\n<pre><code>Target: &lt;person, role, account&gt;   Owner: &lt;who owns the account&gt;\nReason now: &lt;their side&gt; + &lt;our side&gt;   Source: &lt;link&gt;\nRoutes:\n  bridge | how they know each side | you-bridge | bridge-target | score | evidence\nRecommended: &lt;bridge&gt; because &lt;one line&gt;\nReserve: &lt;bridge&gt;\nTo carry: &lt;the small useful thing&gt;\nDraft note: &lt;exact text, not sent&gt;\nUnknowns to ask the user: &lt;list&gt;</code></pre>\n<h2 id=\"what-good-looks-like\">What good looks like</h2>\n<ul><li>The best operators start with who the bridge trusts, not with who the target is.</li><li>Every score has evidence a colleague could check: a shared project, a deal, a date range.</li><li>The map says &quot;no warm path&quot; when there isn't one. That is a real finding, and it sends you to a well-researched direct message.</li><li>The bridge can act in a minute, from a phone, without explaining anything on your behalf.</li><li>The common mistake is treating a mutual online connection as a warm path. The bridge replies &quot;I don't really know them&quot;, and a favour is gone.</li></ul>\n<h2 id=\"rules\">Rules</h2>\n<ul><li>MUST show the exact message and get approval before anything is sent.</li><li>MUST check with the account owner before using a route into their account.</li><li>MUST let the bridge decline without a reason, and never ask the same person twice for the same target.</li><li>NEVER claim or imply a relationship that has not been confirmed.</li><li>NEVER name the bridge to the target before the bridge has agreed.</li></ul>\n<h2 id=\"example-prompts\">Example prompts</h2>\n<ul><li>&quot;Who can get me a warm intro to the new operations director at Fabrikam?&quot;</li><li>&quot;Map our team's relationships into these ten accounts and give me one route for each.&quot;</li><li>&quot;I have a mutual connection with this buyer. Is it strong enough to use, and what should I send?&quot;</li></ul>\n",
+      "headings": [
+        {
+          "level": 2,
+          "id": "inputs",
+          "text": "Inputs"
+        },
+        {
+          "level": 2,
+          "id": "the-play",
+          "text": "The play"
+        },
+        {
+          "level": 3,
+          "id": "1-find-the-reason-before-the-route",
+          "text": "1. Find the reason before the route"
+        },
+        {
+          "level": 3,
+          "id": "2-name-two-to-four-people-not-one",
+          "text": "2. Name two to four people, not one"
+        },
+        {
+          "level": 3,
+          "id": "3-list-every-possible-bridge",
+          "text": "3. List every possible bridge"
+        },
+        {
+          "level": 3,
+          "id": "4-score-the-relationship-not-the-connection",
+          "text": "4. Score the relationship, not the connection"
+        },
+        {
+          "level": 3,
+          "id": "5-pick-one-route-per-target",
+          "text": "5. Pick one route per target"
+        },
+        {
+          "level": 3,
+          "id": "6-give-the-bridge-something-to-carry",
+          "text": "6. Give the bridge something to carry"
+        },
+        {
+          "level": 3,
+          "id": "7-draft-then-stop",
+          "text": "7. Draft, then stop"
+        },
+        {
+          "level": 3,
+          "id": "8-ask-for-the-next-hop",
+          "text": "8. Ask for the next hop"
+        },
+        {
+          "level": 2,
+          "id": "output-format",
+          "text": "Output format"
+        },
+        {
+          "level": 2,
+          "id": "what-good-looks-like",
+          "text": "What good looks like"
+        },
+        {
+          "level": 2,
+          "id": "rules",
+          "text": "Rules"
+        },
+        {
+          "level": 2,
+          "id": "example-prompts",
+          "text": "Example prompts"
+        }
+      ],
+      "prompts": [
+        "Who can get me a warm intro to the new operations director at Fabrikam?",
+        "Map our team's relationships into these ten accounts and give me one route for each.",
+        "I have a mutual connection with this buyer. Is it strong enough to use, and what should I send?"
+      ],
+      "references": [
+        {
+          "file": "references/bridge-notes.md",
+          "title": "Bridge notes",
+          "markdown": "# Bridge notes\n\nThe note goes to the bridge, not the target. It has one job: make it easy and safe to pass something on.\n\n## Shape\n\n1. Who you want to reach, by name and role.\n2. Why now, in one line, from a public source.\n3. The useful thing, attached or linked, small enough to read in two minutes.\n4. A way out: \"If you don't know her well enough, no problem at all.\"\n\nKeep it under 90 words. Put nothing in it you would not want the target to read, because good notes get forwarded whole.\n\n## Things worth carrying\n\n| Buyer's situation | Useful thing |\n| --- | --- |\n| New in the role | One page on what changed in their market since the last person had the job |\n| Hiring for a problem | How two similar teams solved it, with or without the hire |\n| Just launched something | Three things a first-time user stumbles on, with screenshots |\n| Public complaints | The complaints grouped by cause, with the one that looks cheapest to fix |\n\nUse public information only. If it criticises their work, make it something they would thank you for, and say it privately.\n\n## Worked example\n\nEvery name and detail here is invented.\n\n**Target:** Lena Ortiz, new operations director at Fabrikam.\n**Their side:** she started six weeks ago; Fabrikam is advertising for four returns clerks.\n**Our side:** a customer of similar size cut its returns backlog without hiring.\n\n| Bridge | You to bridge | Bridge to target | Route score |\n| --- | --- | --- | --- |\n| Sam, former colleague | 5, confirmed | 2, inferred: same employer, different sites | 2 |\n| Priya, customer | 4, confirmed | 4, confirmed: ran a project with Lena | 4 |\n| Dev, online connection | 1 | 5, confirmed: reports to her | 1 |\n\nDev knows Lena best, but barely knows you, so that path is weak. Sam knows you best, but not her. Priya is the route. Sam is the reserve, for advice only.\n\n**Note to Priya, held for approval:**\n\n> Hi Priya, I noticed Lena Ortiz has taken over operations at Fabrikam and is hiring four returns clerks. I put together one page on how a similar team cleared its backlog without adding people. You worked with her on the warehouse move. Would she find this useful? If so, feel free to pass it on. If you'd rather not, no problem at all.\n\n**After the conversation:** Lena says the finance lead should see it. Log it: *next hop: finance lead, named by Lena, with the date.* Then thank Priya and tell her how it went.\n\n## When it goes wrong\n\n- **\"I don't really know them.\"** Your score was too high. Thank them, correct the map, move to the reserve.\n- **Silence for a week.** One light nudge, then stop. The relationship is worth more than this target.\n- **The bridge introduces you with no warning.** Reply within the day, thank them, and open with the useful thing.\n",
+          "html": "<p>The note goes to the bridge, not the target. It has one job: make it easy and safe to pass something on.</p>\n<h2 id=\"shape\">Shape</h2>\n<ol><li>Who you want to reach, by name and role.</li><li>Why now, in one line, from a public source.</li><li>The useful thing, attached or linked, small enough to read in two minutes.</li><li>A way out: &quot;If you don't know her well enough, no problem at all.&quot;</li></ol>\n<p>Keep it under 90 words. Put nothing in it you would not want the target to read, because good notes get forwarded whole.</p>\n<h2 id=\"things-worth-carrying\">Things worth carrying</h2>\n<div class=\"md-table\"><table><thead><tr><th>Buyer's situation</th><th>Useful thing</th></tr></thead><tbody><tr><td>New in the role</td><td>One page on what changed in their market since the last person had the job</td></tr><tr><td>Hiring for a problem</td><td>How two similar teams solved it, with or without the hire</td></tr><tr><td>Just launched something</td><td>Three things a first-time user stumbles on, with screenshots</td></tr><tr><td>Public complaints</td><td>The complaints grouped by cause, with the one that looks cheapest to fix</td></tr></tbody></table></div>\n<p>Use public information only. If it criticises their work, make it something they would thank you for, and say it privately.</p>\n<h2 id=\"worked-example\">Worked example</h2>\n<p>Every name and detail here is invented.</p>\n<p><strong>Target:</strong> Lena Ortiz, new operations director at Fabrikam. <strong>Their side:</strong> she started six weeks ago; Fabrikam is advertising for four returns clerks. <strong>Our side:</strong> a customer of similar size cut its returns backlog without hiring.</p>\n<div class=\"md-table\"><table><thead><tr><th>Bridge</th><th>You to bridge</th><th>Bridge to target</th><th>Route score</th></tr></thead><tbody><tr><td>Sam, former colleague</td><td>5, confirmed</td><td>2, inferred: same employer, different sites</td><td>2</td></tr><tr><td>Priya, customer</td><td>4, confirmed</td><td>4, confirmed: ran a project with Lena</td><td>4</td></tr><tr><td>Dev, online connection</td><td>1</td><td>5, confirmed: reports to her</td><td>1</td></tr></tbody></table></div>\n<p>Dev knows Lena best, but barely knows you, so that path is weak. Sam knows you best, but not her. Priya is the route. Sam is the reserve, for advice only.</p>\n<p><strong>Note to Priya, held for approval:</strong></p>\n<blockquote><p>Hi Priya, I noticed Lena Ortiz has taken over operations at Fabrikam and is hiring four returns clerks. I put together one page on how a similar team cleared its backlog without adding people. You worked with her on the warehouse move. Would she find this useful? If so, feel free to pass it on. If you'd rather not, no problem at all.</p>\n</blockquote>\n<p><strong>After the conversation:</strong> Lena says the finance lead should see it. Log it: <em>next hop: finance lead, named by Lena, with the date.</em> Then thank Priya and tell her how it went.</p>\n<h2 id=\"when-it-goes-wrong\">When it goes wrong</h2>\n<ul><li><strong>&quot;I don't really know them.&quot;</strong> Your score was too high. Thank them, correct the map, move to the reserve.</li><li><strong>Silence for a week.</strong> One light nudge, then stop. The relationship is worth more than this target.</li><li><strong>The bridge introduces you with no warning.</strong> Reply within the day, thank them, and open with the useful thing.</li></ul>\n",
+          "words": 465
+        },
+        {
+          "file": "references/path-scoring.md",
+          "title": "Path scoring",
+          "markdown": "# Path scoring\n\nScore both halves of the path from 0 to 5. The path is only as strong as its weaker half, so **the route score is the lower of the two numbers**, not the average.\n\nThe numbers are a starting rubric for ranking routes against each other, not a prediction of reply rates. Adjust them once you have your own results.\n\n## The rubric\n\n| Score | What it means | Evidence to look for |\n| --- | --- | --- |\n| 5 | Would pick up the phone | Worked side by side, closed or delivered something together, in touch in the last six months |\n| 4 | Would reply the same day | Worked together, but contact has lapsed |\n| 3 | Would remember and be friendly | Same project, customer or partner team, limited direct contact |\n| 2 | Would recognise the name | Same employer and overlapping years, or met at an event |\n| 1 | Connected, nothing more | Online connection, no shared work |\n| 0 | Unknown or strained | No evidence, or a relationship that ended badly |\n\nMark each score **confirmed** (a person told you) or **inferred** (from records). An inferred score is capped at 3 until someone confirms it.\n\n## What to do with the score\n\n| Route score | Action |\n| --- | --- |\n| 4-5 | Use it. Send the bridge the note and the thing to carry. |\n| 3 | Use it, but ask the bridge first how well they know the person. |\n| 2 | Ask for advice, not an introduction: \"Is this the right person to speak to about X?\" |\n| 0-1 | Not a warm path. Write a direct message and do not mention the connection. |\n\n## Tie-breakers\n\n1. The bridge who gains something by passing it on.\n2. The bridge you have asked least recently. More than one favour a quarter from the same person needs a very good reason.\n3. The bridge closest to the problem, over the one closest to the top.\n\n## Edge cases\n\n- **The bridge works for a competitor of the target.** Do not use them.\n- **The bridge has just left the target company.** Ask how they left before anything else.\n- **Two colleagues know the same buyer.** The one with the confirmed score goes first. Agree it between you before either writes.\n- **The bridge is a customer with an open problem.** Fix the problem first. No ask until it is closed.\n- **The only path runs through someone senior.** Use it for a specific, short question. Do not spend it on a general introduction.\n",
+          "html": "<p>Score both halves of the path from 0 to 5. The path is only as strong as its weaker half, so <strong>the route score is the lower of the two numbers</strong>, not the average.</p>\n<p>The numbers are a starting rubric for ranking routes against each other, not a prediction of reply rates. Adjust them once you have your own results.</p>\n<h2 id=\"the-rubric\">The rubric</h2>\n<div class=\"md-table\"><table><thead><tr><th>Score</th><th>What it means</th><th>Evidence to look for</th></tr></thead><tbody><tr><td>5</td><td>Would pick up the phone</td><td>Worked side by side, closed or delivered something together, in touch in the last six months</td></tr><tr><td>4</td><td>Would reply the same day</td><td>Worked together, but contact has lapsed</td></tr><tr><td>3</td><td>Would remember and be friendly</td><td>Same project, customer or partner team, limited direct contact</td></tr><tr><td>2</td><td>Would recognise the name</td><td>Same employer and overlapping years, or met at an event</td></tr><tr><td>1</td><td>Connected, nothing more</td><td>Online connection, no shared work</td></tr><tr><td>0</td><td>Unknown or strained</td><td>No evidence, or a relationship that ended badly</td></tr></tbody></table></div>\n<p>Mark each score <strong>confirmed</strong> (a person told you) or <strong>inferred</strong> (from records). An inferred score is capped at 3 until someone confirms it.</p>\n<h2 id=\"what-to-do-with-the-score\">What to do with the score</h2>\n<div class=\"md-table\"><table><thead><tr><th>Route score</th><th>Action</th></tr></thead><tbody><tr><td>4-5</td><td>Use it. Send the bridge the note and the thing to carry.</td></tr><tr><td>3</td><td>Use it, but ask the bridge first how well they know the person.</td></tr><tr><td>2</td><td>Ask for advice, not an introduction: &quot;Is this the right person to speak to about X?&quot;</td></tr><tr><td>0-1</td><td>Not a warm path. Write a direct message and do not mention the connection.</td></tr></tbody></table></div>\n<h2 id=\"tie-breakers\">Tie-breakers</h2>\n<ol><li>The bridge who gains something by passing it on.</li><li>The bridge you have asked least recently. More than one favour a quarter from the same person needs a very good reason.</li><li>The bridge closest to the problem, over the one closest to the top.</li></ol>\n<h2 id=\"edge-cases\">Edge cases</h2>\n<ul><li><strong>The bridge works for a competitor of the target.</strong> Do not use them.</li><li><strong>The bridge has just left the target company.</strong> Ask how they left before anything else.</li><li><strong>Two colleagues know the same buyer.</strong> The one with the confirmed score goes first. Agree it between you before either writes.</li><li><strong>The bridge is a customer with an open problem.</strong> Fix the problem first. No ask until it is closed.</li><li><strong>The only path runs through someone senior.</strong> Use it for a specific, short question. Do not spend it on a general introduction.</li></ul>\n",
+          "words": 393
+        }
+      ],
+      "words": 1600,
+      "updated": null
     },
     {
       "name": "website-visitor-follow-up",
